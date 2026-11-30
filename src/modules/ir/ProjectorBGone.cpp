@@ -1,4 +1,5 @@
 #include "ProjectorBGone.h"
+#include "TV-B-Gone.h" // for checkIrTxPin()
 #include "core/display.h"
 #include "core/sd_functions.h"
 #include "modules/ir/custom_ir.h"
