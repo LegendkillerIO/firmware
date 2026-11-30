@@ -15,6 +15,7 @@
 void OthersMenu::optionsMenu() {
     options = {
         {"QRCodes",      qrcode_menu                  },
+        {"Geo Runner", geoRunner_setup                },
         {"Megalodon",    shark_setup                  },
 
 #if defined(HAS_MICROPHONE)
