@@ -106,6 +106,7 @@ on:
           - "waveshare-c5-tft"
           - "waveshare-c5-35"
           - "xk404"
+          - "esp32-nodemcu-oled096"
 
 jobs:
   compile_selected:
